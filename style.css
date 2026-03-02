@@ -1,0 +1,44 @@
+.box {
+    display: grid;
+    grid-template-columns: 300px 200px 120px;
+    gap: 1rem;
+    align-items: center;
+}
+.add-button {
+    background-color: rgb(129, 190, 36);
+    border: none;
+    color: white;
+    padding: 1rem;
+    border-radius: 10%;
+    font-size:medium;
+}
+.give-name {
+    display: grid;
+    grid-template-columns: 300px 200px 120px;
+    gap: 1rem;
+}
+.delete-button {
+    background-color: rgb(190, 44, 36);
+    border: none;
+    color: white;
+    padding: 1rem;
+    border-radius: 10%;
+    font-size:medium;
+    text-align: center;
+}
+.action-name , .date-selector {
+    font-size: 1.3rem;
+    font-family: sans-serif;
+}
+.date-selector {
+    display: flex;
+    justify-content: space-between;
+}
+.did-action { 
+  transform: scale(1.5)
+
+}
+.did-action:checked + .action-name {
+    text-decoration: line-through;
+    color: gray;
+}
